@@ -1,7 +1,7 @@
 namespace Jans {
   type ToolArguments = {
-    account_id?: String,
-    sector?: String
+    sector?: String,
+    symbol?: String
   };
 
   type Context = {

@@ -1,0 +1,1 @@
+@id("restricted-symbol") forbid (principal, action == Jans::Action::"research_note", resource) when { context has arguments && context.arguments has symbol && ["NVDA", "NVDa", "NVdA", "NVda", "NvDA", "NvDa", "NvdA", "Nvda", "nVDA", "nVDa", "nVdA", "nVda", "nvDA", "nvDa", "nvdA", "nvda"].contains(context.arguments.symbol) };
